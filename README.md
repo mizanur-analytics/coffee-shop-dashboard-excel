@@ -45,13 +45,16 @@ The dashboard includes:
 ![Coffe_Shop_Projects_2](https://github.com/user-attachments/assets/f57eddcd-1605-4c67-8fc4-c6b7504ac8c4)
 ![Coffe_Shop_Projects_3](https://github.com/user-attachments/assets/9bea5716-cdae-460c-b7c0-a9f62c4ce2b5)
 ## Executive Summary
+
 **Overview of Findings:**
 - Monthly revenue peaks in November and December
 - Afternoon hours (1 PM – 4 PM) see the highest transactions
 - Coffee and pastries are top-selling categories
+
 **Sales Trends:**
 - Morning rush shows high volume but lower revenue per transaction
 - Weekends show higher sales in pastry items compared to weekdays
+
 **Product Performance:**
 - Top 15 products account for ~60% of total transactions
 - Specialty drinks have the highest revenue per item
