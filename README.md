@@ -18,14 +18,17 @@ Additional calculated fields were added:
 - How do sales vary across different store locations?
 - Are there patterns that can help optimize inventory or marketing strategies?
 ## Process
+
 **Step 1: Data Preparation**
 - Conducted data QA and profiling to identify missing or inconsistent values
 - Created calculated columns for revenue, month, day, and hour
+
 **Step 2: Data Exploration with PivotTables**
 - Revenue by month
 - Transactions by day of week and hour
 - Transactions by product category
 - Top 15 products by transactions and revenue
+
 **Step 3: Dashboard Construction**
 - PivotCharts for visual analysis
 - Interactive dashboard layout combining multiple charts
